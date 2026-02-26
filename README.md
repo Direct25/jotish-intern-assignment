@@ -47,6 +47,9 @@ While Jotish is a leading online astrology platform, this specific application s
 ### 6. Verification Success
 ![Success Screen](./src/Jotish_Screenshots/success.png)
 
+### Video link
+[Watch Video](https://drive.google.com/file/d/1xIxGAHnfhaAS4eJm4ROHEc2rKtoyBdVR/view?usp=sharing)
+
 ---
 ## 🛠️ Getting Started
 
