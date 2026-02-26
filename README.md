@@ -4,6 +4,10 @@ A premium, React-based internal employee directory and admin dashboard built for
 
 While Jotish is a leading online astrology platform, this specific application serves as an enterprise-grade internal tool. It securely fetches remote team data from a REST API, features interactive data visualizations, global mapping, and identity verification via webcam.
 
+## 🔗 Live Demo
+
+[Launch Application](https://jotish-intern-assignment.vercel.app/)
+
 ## ✨ Features & Deliverables
 
 - **Authentication** — Login screen with simulated network latency, error handling, and toast notifications.
